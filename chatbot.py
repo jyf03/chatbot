@@ -58,7 +58,7 @@ if prompt := st.chat_input("More questions? Ask here!"):
         message(prompt, is_user=True) # display user message on right
 
 # Generate Gemini response
-        with st.spinner("Thinking..."):
+    with st.spinner("Thinking..."):
         try:
             response = model.generate_content(prompt) # sends the user’s input (prompt) to Google Gemini
             reply = response.text
@@ -71,5 +71,6 @@ if prompt := st.chat_input("More questions? Ask here!"):
             st.error(f"Error: {e}") 
 
             response = None
+
 
 
